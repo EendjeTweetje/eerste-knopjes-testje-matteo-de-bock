@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="1]C}U(bN3wzLWk?RZtJf" x="20" y="20"></block><block type="device_forever" id="P%]6A0t-4LsPIrpcf/.S" x="225" y="20"></block><block type="device_button_event" id="5hmlKQq)PW5_2t`XZQK8" x="405" y="178"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="yeEPRKFjELmeVg|K}4[K"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field></block></statement></block><block type="device_button_event" id="Fv*IZEnN:Qxmd^2z!`E~" x="66" y="203"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="7e8DU+%fKfef^Nf;owpj"><field name="LEDS">`
+        . . . . # 
+        . . . . # 
+        . . . . # 
+        . . . . # 
+        . . . . #
+        `</field></block></statement></block><block type="device_button_event" id="v`,cq]u{(|Ir;q3PuqHe" x="869" y="249"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_show_leds" id=":*gyV8~-JyG,nCa-e:|`"><field name="LEDS">`
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . . #
+        `</field></block></statement></block></xml>
